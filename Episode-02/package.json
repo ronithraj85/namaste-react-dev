@@ -1,0 +1,17 @@
+{
+  "name": "namaste-react",
+  "version": "1.0.0",
+  "description": "Namaste React course.",
+  "keywords": [],
+  "license": "ISC",
+  "author": "RonithRaj",
+  "type": "commonjs",
+  "main": "App.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4",
+    "react": "^19.2.7"
+  }
+}
